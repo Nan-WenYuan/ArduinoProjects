@@ -1,0 +1,24 @@
+# Tauri/Vite dependencies and build outputs
+tools/button-alt-tauri/node_modules/
+tools/button-alt-tauri/dist/
+tools/button-alt-tauri/npm-cache/
+tools/button-alt-tauri/src-tauri/target/
+**/node_modules/
+**/dist/
+**/target/
+
+# Local binaries and debug artifacts
+*.exe
+*.dll
+*.pdb
+*.d
+
+# Arduino and editor local state
+*.bak
+*.tmp
+.vscode/
+.idea/
+
+# OS metadata
+Thumbs.db
+Desktop.ini
